@@ -1,0 +1,8 @@
+tietokantatestailut/
+hello/
+/__MACOSX/
+__pycache__/
+*.pyc
+*/.vscode/
+W7/
+.venv/

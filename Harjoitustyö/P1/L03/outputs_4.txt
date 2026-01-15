@@ -1,0 +1,24 @@
+Program starting.
+Options:
+1 - List notes
+2 - View note
+3 - Add note
+4 - Edit note
+5 - Delete note
+0 - Exit
+Your choice: Search note by title: +-----example-----+
+| ID - 1          |
++-----------------+
+| Hello           |
+| world           |
++-----------------+
+
+Options:
+1 - List notes
+2 - View note
+3 - Add note
+4 - Edit note
+5 - Delete note
+0 - Exit
+Your choice: 
+Program ending.

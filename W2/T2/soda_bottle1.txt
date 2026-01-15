@@ -1,0 +1,3 @@
+Cola;1.5
+Fanta;2
+Jaffa;0.33

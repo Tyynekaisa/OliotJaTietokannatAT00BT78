@@ -1,0 +1,23 @@
+Program starting.
+Options:
+1 - List notes
+2 - View note
+3 - Add note
+4 - Edit note
+5 - Delete note
+0 - Exit
+Your choice: +===== notes =====+
+| ID - Title      |
++-----------------+
+| 1 - example     |
++=================+
+
+Options:
+1 - List notes
+2 - View note
+3 - Add note
+4 - Edit note
+5 - Delete note
+0 - Exit
+Your choice: 
+Program ending.

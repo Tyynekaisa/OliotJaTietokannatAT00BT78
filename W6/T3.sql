@@ -1,0 +1,1 @@
+SELECT city, COUNT(account_id) FROM Accounts GROUP BY city HAVING COUNT(account_id) >= 5 ORDER BY city ASC;

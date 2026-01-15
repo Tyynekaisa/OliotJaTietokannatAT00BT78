@@ -1,0 +1,19 @@
+Program starting.
+Options:
+1 - List notes
+2 - View note
+3 - Add note
+4 - Edit note
+5 - Delete note
+0 - Exit
+Your choice: Insert note title: Insert row number to edit 1-2, 0 to cancel: Insert replacement row: Edit completed!
+
+Options:
+1 - List notes
+2 - View note
+3 - Add note
+4 - Edit note
+5 - Delete note
+0 - Exit
+Your choice: 
+Program ending.
